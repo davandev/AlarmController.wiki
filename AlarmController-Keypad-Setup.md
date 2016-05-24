@@ -17,7 +17,7 @@ Press options button on your phone to display menu, then select 'settings'. (The
   _Default user_: At least one user has to be configured as 'default user', the username and password of the default user will be used to fetch the current status of the alarm.<br>
 * **Fibaro global variable Alarm Type**<br>
 The variable needs to be configured as a global variable in the Fibaro system and should reflect the different type of alarms.<br>
-Only two different protection types are currently supported (Alarm and Shell).\n Alarm = All devices are armed (door/window/motion sensors)\n Shell = Only the outer shell are armed (door/window sensors)
-  _Global variable that gives the current alarm type_ : The name of the global variable in the fibaro system that holds the alarm type.
-  _Value during active alarm_ : The value that alarm type returns when the alarm is active.
-  _Value during active perimeter alarm_ : The value that the alarm type returns when the perimeter/shell protection is active
+Only two different protection types are currently supported (Alarm and Shell).\n Alarm = All devices are armed (door/window/motion sensors)\n Shell = Only the outer shell are armed (door/window sensors)<br>
+  _Global variable that gives the current alarm type_ : The name of the global variable in the fibaro system that holds the alarm type.<br>
+  _Value during active alarm_ : The value that alarm type returns when the alarm is active.<br>
+  _Value during active perimeter alarm_ : The value that the alarm type returns when the perimeter/shell protection is active<br>
