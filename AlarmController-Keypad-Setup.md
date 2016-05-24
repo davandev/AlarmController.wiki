@@ -5,6 +5,13 @@ To install the app you have to enable installation of unknown sources in your ph
 The application requires some initial configuration before it can be properly started.
 
 Press options button on your phone to display menu, then select 'settings'. (The settings menu is protected with a pincode, the default pincode is '1234'.)<br>
+### Application settings
+* **Keypad id** : Id of the keypad, used when sending telegram messages.<br>
+* **Escape time** : Sets the count down timer when arming alarm<br>
+* **Pincode for settings menu** :Pin code to protect settings menu from unauthorized access.<br>
+* **Camera** : Enable front camera to take picture at disarm<br>
+* **Wakeup screen** : Wakes up the screen at received events. 
+   _Enable wakeup screen_ The WakeUp service will start a webserver and listen for wakeup requests. At reception of a request the screen will wakeup. In the Fibaro system you need to configure a scene that will trigger a request when a motion detector or a door sensor is breached
 ### Fibaro settings menu
 * **Fibaro server address** : Add the ipaddress to your Fibaro server.
 * **Configure user** : You need to add at least one default user. <br>
