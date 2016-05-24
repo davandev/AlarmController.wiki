@@ -18,6 +18,10 @@ Currently pretty useless since the picture is stored on device only...<br>
  _Enable sending of Telegram messages_ : Will enable sending telegram messages when disarming the alarm.<br>
  _Telegram token_ : The telegram token<br>
 
+* **Battery settings**<br>
+ _Enable charging control_ : Enable control of charging<br>
+ _Run scene at low battery level_ : Run a fibaro scene when battery level of the phone is low.<br> 
+ _Run scene at high battery level_ : Run a fibaro scene when battery level of the phone is high.<br>
 ### Fibaro settings menu
 * **Fibaro server address** : Add the ipaddress to your Fibaro server.
 * **Configure user** : You need to add at least one default user. <br>
