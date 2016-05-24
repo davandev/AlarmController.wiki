@@ -1,1 +1,20 @@
-Welcome to the AlarmController wiki!
+AlarmController Keypad setup!
+
+## Installation 
+To install the app you have to enable installation of unknown sources in your phone.
+
+## Initial Configuration
+The application requires some initial configuration before it can be properly started.
+
+Press options button on your phone to display menu, then select 'settings'. (The settings menu is protected with a pincode, the default pincode is '1234'.)<br>
+### Fibaro settings menu
+* **Fibaro server address** : Add the ipaddress to your Fibaro server.
+* **Configure user** : You need to add at least one default user. <br>
+  _Fibaro username_ :Needs to match an existing username in your fibaro system.<br>
+  _Fibaro password_ :Needs to match the password of your selected username. <br>
+  _Pincode_ :Free to pick whatever, it is only used on the phone to authenticate when disarming the alarm. <br>
+  _Telegram ChatId_ : The Telegram chatid. 
+  _Default user_: At least one user has to be configured as 'default user', the username and password of the default user will be used to fetch the current status of the alarm.<br>
+* **Fibaro global variable Alarm Type**<br>
+The variable needs to be configured as a global variable in the Fibaro system and should reflect the different type of alarms.<br>
+Only two different protection types are currently supported (Alarm and Shell).\n Alarm = All devices are armed (door/window/motion sensors)\n Shell = Only the outer shell are armed (door/window sensors)
