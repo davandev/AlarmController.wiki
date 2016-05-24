@@ -14,7 +14,7 @@ Currently pretty useless since the picture is stored on device only...<br>
 * **Wakeup screen** : Wakes up the screen at received events.<br>
    _Enable wakeup screen_ The WakeUp service will start a webserver (on port 8080) and listen for wakeup requests (/WakeUp). At reception of a request the screen will wakeup. In the Fibaro system you need to configure a scene that will trigger a request when a motion detector or a door sensor is breached<br>
 
-* **Telegram settings**
+* **Telegram settings**<br>
  _Enable sending of Telegram messages_ : Will enable sending telegram messages when disarming the alarm.<br>
  _Telegram token_ : The telegram token<br>
 
