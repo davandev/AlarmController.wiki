@@ -19,4 +19,4 @@ Only two different protection types are currently supported (Alarm and Shell).\n
   _Global variable that gives the current alarm type_ : The name of the global variable in the fibaro system that holds the alarm type.<br>
   _Value during active alarm_ : The value that alarm type returns when the alarm is active.<br>
   _Value during active perimeter alarm_ : The value that the alarm type returns when the perimeter/shell protection is active<br>
-* **Global variable alarm state**<br>
+* **Fibaro global variable Alarm State**<br>
