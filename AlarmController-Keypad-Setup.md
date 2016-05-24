@@ -10,7 +10,7 @@ Press options button on your phone to display menu, then select 'settings'. (The
 * **Escape time** : Sets the count down timer when arming alarm<br>
 * **Pincode for settings menu** :Pin code to protect settings menu from unauthorized access.<br>
 * **Camera** : Enable front camera to take picture at disarm<br>
-Currently pretty useless since the picture is stored on device only...
+Currently pretty useless since the picture is stored on device only...<br>
 * **Wakeup screen** : Wakes up the screen at received events.<br>
    _Enable wakeup screen_ The WakeUp service will start a webserver (on port 8080) and listen for wakeup requests (/WakeUp). At reception of a request the screen will wakeup. In the Fibaro system you need to configure a scene that will trigger a request when a motion detector or a door sensor is breached<br>
 
