@@ -18,3 +18,4 @@ Press options button on your phone to display menu, then select 'settings'. (The
 * **Fibaro global variable Alarm Type**<br>
 The variable needs to be configured as a global variable in the Fibaro system and should reflect the different type of alarms.<br>
 Only two different protection types are currently supported (Alarm and Shell).\n Alarm = All devices are armed (door/window/motion sensors)\n Shell = Only the outer shell are armed (door/window sensors)
+  _Global variable that gives the current alarm type_ : The name of the global variable in the fibaro system that holds the alarm type
