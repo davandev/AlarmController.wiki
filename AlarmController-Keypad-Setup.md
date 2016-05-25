@@ -1,5 +1,6 @@
 ## Installation 
-To install the app you have to enable installation of unknown sources in your phone.
+The application is designed for a ~4-5 inch screen, it should work on bigger screens though.<br> 
+I took an spare android phone running android 4.4.x. which I had at home, performed a factory reset and configured it with a new android user account. To install the app you have to enable installation of unknown sources in your phone. 
 
 ## Initial Configuration
 The application requires some initial configuration before it can be properly started.
@@ -38,6 +39,11 @@ Only two different protection types are currently supported (Alarm and Shell).\n
   _Value during active alarm_ : The value that alarm type returns when the alarm is active.<br>
   _Value during active perimeter alarm_ : The value that the alarm type returns when the perimeter/shell protection is active<br>
 * **Fibaro global variable Alarm State**<br>
+The variable needs to be configured as a global variable in the Fibaro system and should reflect the different type of alarm states. (For example disarmed/disarming/armed/arming/breached)<br>
+_Global variable that gives the current alarm type_ : The name of the global variable int the fibaro system that holde the alarm state.<br>
+_Armed state value_ : Value that the alarm state variable will have when the alarm is armed.<br>
+_Disarmed state value_ : Value that alarm state variable will have when the alarm is disarmed.<br>
+_Breached state value_ : Value that the alarm state variable will have when the alarm is breached.<br>
 
 ###Fibaro server settings
 
