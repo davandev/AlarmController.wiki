@@ -7,6 +7,7 @@ The application requires some initial configuration before it can be properly st
 
 Press options button on your phone to display menu, then select 'settings'. (The settings menu is protected with a pincode, the default pincode is '1234'.)<br>
 ### Application settings
+
 * **Keypad id** : Id of the keypad, used when sending telegram messages.<br>
 * **Escape time** : Sets the count down timer when arming alarm<br>
 * **Pincode for settings menu** :Pin code to protect settings menu from unauthorized access.<br>
@@ -46,5 +47,19 @@ _Disarmed state value_ : Value that alarm state variable will have when the alar
 _Breached state value_ : Value that the alarm state variable will have when the alarm is breached.<br>
 
 ###Fibaro server settings
+Settings when arming/disarming is performed directly via Fibaro system.<br>
+_Control via Fibaro server_ : Enable arming/disarming directly towards Fibaro system.<br>
+_Virtual device id_ : The Fibaro id of the virtual device that arm/disarm alarm.<br> 
+_Button id to arm shell protection_ : The virtual device button id for arming shell/perimeter alarm.<br> 
+_Button id to disarm shell protection_ : The virtual device button id for disarming shell/perimeter alarm.<br>
+_Button id to arm alarm_ : The virtual device button id for arming alarm.<br>
+_Button id to disarm alarm_ : The virtual device button id for disarming alarm.<br>
 
 ###External server settings
+Settings when using an external server to perform pincode authentication and arming/disarming the Fibaro alarm.<br>
+_External server_ : Enable use of an external server for arming/disarming the Fibaro alarm.<br>
+_External server address(:port)_ : The ipaddress and port to the external server.<br>
+_Arm shell url_ : The external server uri for arming the shell/perimeter alarm.<br>
+_Disarm shell url_ : The external server uri for disarming the shell perimeter alarm.<br>
+_Arm alarm url_ : The external server uri for arming the alarm.<br>
+_Disarm alarm url_ : The external server uri for disarming the alarm.<br>
