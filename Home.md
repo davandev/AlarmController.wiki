@@ -1,4 +1,4 @@
 I will try to update the wiki with all information necessary to get the application configured and working with the Fibaro system.
 
-* Installing application
+* [Installing application](https://github.com/davandev/AlarmController/wiki/AlarmController-Keypad-Setup)
 * Fibaro configuration
